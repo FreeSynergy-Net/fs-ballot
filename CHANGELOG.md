@@ -1,6 +1,19 @@
 # Changelog
 
-Version = tag; all crates of the workspace carry the same version (ADR 0064, 0.0.N). No tag is set by the work branch.
+Version = tag; all crates of the workspace carry the same version (ADR 0064, number scheme 0.N.x: appending = x, a break = N). No tag is set by the work branch.
+
+## 0.1.0
+
+### English
+
+- First version in the registry `freesynergy` (W1, "versions instead of rev pins"; number scheme 0.N.x: appending = x, a break = N). Last tag before: `v0.0.1`. One bundled clean break:
+- BREAKING (0.x): `#[non_exhaustive]` on the growing types, so later additions are not breaking: enum `Error`. Match them with a wildcard arm.
+- Every published package has `publish = ["freesynergy"]` and carries `LICENSE-MIT` and `LICENSE-APACHE` in its own folder (they go into the `.crate`). `repository` names FreeSynergy-Net. No `Cargo.lock` is committed (library); the CI pins are fs-release ec349bdb.
+- Written with the help of Claude (Anthropic).
+
+### Deutsch
+
+- Erste Fassung in der Registry `freesynergy` (W1, "Versionen statt rev-Pins"; Zahlenschema 0.N.x). Letzter Tag davor: `v0.0.1`. Ein gebuendelter sauberer Bruch: `#[non_exhaustive]` an den wachsenden Typen (enum `Error`), also mit einem Platzhalter-Zweig matchen. Jedes veroeffentlichte Paket hat `publish = ["freesynergy"]` und die Lizenzdateien im eigenen Ordner; kein `Cargo.lock` im Repo; CI-Pins auf fs-release ec349bdb. Geschrieben mit Hilfe von Claude (Anthropic).
 
 ## 0.0.1
 

@@ -4,6 +4,7 @@
 
 /// Why the urn refused.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
+#[non_exhaustive]
 pub enum Error {
     /// The token was never issued here, or is spent. The two cases are not told apart on purpose.
     #[error("the token is unknown or already spent")]

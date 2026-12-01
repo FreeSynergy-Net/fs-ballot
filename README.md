@@ -6,7 +6,7 @@
 
 ## What it can do today
 
-Latest tag: none yet. The version in this tree is `0.0.1`.
+Latest tag: `v0.0.1`. The version in this tree is `0.1.0` (the first version in the registry `freesynergy`; use `fs-ballot` with `version = "0.1"` with `registry = "freesynergy"`).
 
 - `Lane`: the pure logic (pending ballots, released batches, unspent token hashes). `Meta` lets counts travel with a batch.
 - `Urn`: the trait a storage backend implements: `issue_token`, `admit`, `cast`, `release`, `released`, `held_back`, `rows`. `rows` is the stored state as typed rows (no JSON, no blob): pending ballots, batches, token hashes.
@@ -42,7 +42,7 @@ FreeSynergy is a family of programs that are free for everyone, forever, and tha
 
 ## Was heute geht
 
-Letzter Tag: noch keiner. Die Version in diesem Baum ist `0.0.1`.
+Letzter Tag: `v0.0.1`. Die Version in diesem Baum ist `0.1.0` (die erste Fassung in der Registry `freesynergy`).
 
 - `Lane`: die reine Logik (wartende Stimmzettel, freigegebene Stapel, unverbrauchte Token-Hashes). `Meta` lässt Zählwerte mit einem Stapel mitreisen.
 - `Urn`: der Trait, den ein Speicher umsetzt: `issue_token`, `admit`, `cast`, `release`, `released`, `held_back`, `rows`. `rows` ist der gespeicherte Zustand als typisierte Zeilen (kein JSON, kein Blob).
